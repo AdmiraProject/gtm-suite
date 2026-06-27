@@ -1,0 +1,8 @@
+{
+  "name": "hormozi-skills",
+  "description": "Alex Hormozi Grand Slam Offer system — 18 skills + 6 agents for market research, offer building, value optimization, pricing, positioning, hooks, and landing page copy.",
+  "version": "1.0.0",
+  "author": { "name": "Alex Smedile" },
+  "license": "MIT",
+  "homepage": "https://github.com/alexsmedile/hormozi-skills"
+}

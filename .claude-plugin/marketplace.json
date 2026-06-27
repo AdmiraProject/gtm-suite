@@ -1,0 +1,28 @@
+{
+  "name": "gtm-suite",
+  "owner": {
+    "name": "Andre"
+  },
+  "metadata": {
+    "description": "Andre's GTM suite — Hormozi offer-building skills + ColdIQ outbound/GTM skills, bundled as two installable plugins.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hormozi-skills",
+      "source": "./hormozi-skills",
+      "description": "Alex Hormozi Grand Slam Offer system — 18 skills + 6 agents for market research, offer building, pricing, positioning, hooks, pitch, and landing page copy.",
+      "version": "1.0.0",
+      "category": "business",
+      "keywords": ["hormozi", "offer", "pricing", "sales", "positioning", "grand-slam-offer"]
+    },
+    {
+      "name": "coldiq-gtm-skills",
+      "source": "./coldiq-gtm-skills",
+      "description": "ColdIQ GTM library — 7 master orchestrators (Clay, Cold Email, LinkedIn Ads/Content, List Building, n8n, Signal Sourcer) + 34 standalone outbound skills.",
+      "version": "1.0.0",
+      "category": "business",
+      "keywords": ["gtm", "outbound", "cold-email", "clay", "linkedin", "signals", "sdr"]
+    }
+  ]
+}

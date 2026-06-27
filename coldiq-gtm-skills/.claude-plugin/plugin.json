@@ -1,0 +1,8 @@
+{
+  "name": "coldiq-gtm-skills",
+  "description": "ColdIQ GTM library — 7 master orchestrators + 34 standalone skills for outbound, enrichment (Clay), list building, buying signals, LinkedIn ads/content, and n8n automation.",
+  "version": "1.0.0",
+  "author": { "name": "Sacha (ColdIQ)" },
+  "license": "MIT",
+  "homepage": "https://github.com/sachacoldiq/ColdIQ-s-GTM-Skills"
+}
